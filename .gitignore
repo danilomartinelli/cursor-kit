@@ -1,0 +1,9 @@
+agents/
+extensions/
+plans/
+projects/
+skills-cursor/
+snapshots/
+argv.json
+ide_state.json
+.DS_Store
